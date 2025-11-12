@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIT CHAT - AI Powered Assistant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+      color: #111;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: url('https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/Birla_Institute_of_Technology_Mesra.png/250px-Birla_Institute_of_Technology_Mesra.png') no-repeat center center;
+      background-size: 500px auto;
+      opacity: 0.08;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+
+    header {
+      position: absolute;
+      top: 20px;
+      left: 40px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      z-index: 2;
+    }
+
+    header img {
+      height: 60px;
+      width: auto;
+    }
+
+    header h2 {
+      font-size: 1.2em;
+      color: #002b5b;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    h1, p, .button, .authors, .difference {
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      font-size: 3em;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: #002b5b;
+    }
+
+    p {
+      max-width: 700px;
+      line-height: 1.6;
+      font-size: 1.2em;
+      margin: 15px auto;
+      color: #222;
+    }
+
+    .difference {
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    .difference h2 {
+      color: #002b5b;
+      font-size: 1.6em;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .difference p {
+      font-size: 1em;
+      color: #444;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.4;
+    }
+
+    .authors {
+      margin-top: 30px;
+      font-size: 1em;
+      color: #333;
+      opacity: 0.8;
+    }
+
+    .highlight {
+      color: #007acc;
+      font-weight: 600;
+    }
+
+    .button {
+      margin-top: 25px;
+      background: #007acc;
+      color: #fff;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1em;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .button:hover {
+      background: #005f99;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/Birla_Institute_of_Technology_Mesra.png/250px-Birla_Institute_of_Technology_Mesra.png" alt="BIT Mesra Logo">
+    <h2>Birla Institute of Technology, Mesra</h2>
+  </header>
+
+  <h1>BIT CHAT</h1>
+  <p>An <span class="highlight">AI-powered chatbot</span> developed at <span class="highlight">Birla Institute of Technology, Mesra</span>. BIT CHAT assists students, researchers, and faculty in finding solutions, exploring academic resources, and enhancing research collaboration through intelligent conversations.</p>
+  
+  <div class="difference">
+    <h2>How We’re Different</h2>
+    <p>BIT CHAT stands apart from other AI assistants through its <span class="highlight">academic precision</span>, <span class="highlight">intelligent comparisons</span>, and a <span class="highlight">research-focused</span> design that helps students and scholars achieve accurate, insightful, and reliable outcomes.</p>
+  </div>
+
+  <a href="https://www.securemydetails.blogspot.com" target="_blank" class="button">Try BIT CHAT AI</a>
+  <div class="authors">Developed by <br><strong>Anish Srivastava</strong>, <strong>Zayed Ahmed</strong>, <strong>Avinash Kumar</strong>, and <strong>Prem Raj</strong></div>
+</body>
+</html>
